@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ADK: Debug Web UI",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "C:\\Users\\parakath.begam\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+      "module": "google.adk.cli",
+      "args": ["web"],
+      "justMyCode": true
+    }
+  ]
+}
